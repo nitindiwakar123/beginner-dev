@@ -61,7 +61,7 @@ function Header() {
                     </div>
                     {!isHidden && <ul className='mt-5 flex md:hidden flex-col gap-3 pl-10'>
                         {navlinks.map((link) => (
-                            <li key={link.title} className='w-full text-lg hover:bg-white transition-all duration-200'>
+                            <li key={link.title} className='w-full text-lg transition-all duration-200'>
                                 <NavLink className={({ isActive }) => (isActive ? "text-white" : "text-gray-600")} to={link.path}>
                                     {link.title}
                                 </NavLink>
